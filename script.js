@@ -1,7 +1,4 @@
-"use strict";
-
 window.addEventListener("load",function() {
-
   const sqWidthMin = 5; // length of square side 5..sqWidthMax
   const sqWidthMax = 10; // length of square side sqWidthMin..50
   const DHUE = 2; // integer 1-10 - hue change by step
