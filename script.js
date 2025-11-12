@@ -4,21 +4,14 @@ window.addEventListener("load",function() {
   const DHUE = 2;
   const DLUM = 1;
   const SPEED = 2;
-
   let canv, ctx;    // canvas and context
-
   let maxx, maxy;   // canvas dimensions
-
   let sqWidth, sqRad;  // square side length, quarter of circle radius (1/2 sqWidth)
   let grid;
   let nbx, nby;
   let hnbx, hnby; // number of squares in the half of the width, height of the canvas
-
   let groups;
   let listReachable;
-
-// for animation
-
   let events;
   let colorMode;
 
