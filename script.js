@@ -1,9 +1,9 @@
 window.addEventListener("load",function() {
-  const sqWidthMin = 5; // length of square side 5..sqWidthMax
-  const sqWidthMax = 10; // length of square side sqWidthMin..50
-  const DHUE = 2; // integer 1-10 - hue change by step
-  const DLUM = 1; // 0.1 - 5 - lightness change by step
-  const SPEED = 2; // 0 to 100
+  const sqWidthMin = 5;
+  const sqWidthMax = 10;
+  const DHUE = 2;
+  const DLUM = 1;
+  const SPEED = 2;
 
   let canv, ctx;    // canvas and context
 
